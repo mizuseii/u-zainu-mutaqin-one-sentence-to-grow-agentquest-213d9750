@@ -1,0 +1,1 @@
+Add a streak badge that mints only after seven consecutive daily check-ins, so each check-in is one step toward a badge on the profile and missing a day resets the streak.
